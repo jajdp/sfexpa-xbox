@@ -77,7 +77,7 @@ $?
 | **Python 3** | Los parches. Nada más que la biblioteca estándar |
 | **Git** | Clonar el proyecto del juego con sus submódulos |
 | **Tu disco y tu BIOS** | Un volcado NTSC-U de `SLUS-00548` (`.bin` + `.cue`) y una **BIOS SCPH-1001 de consola**. Este juego no arranca sin ella |
-| **Una Xbox Series en modo desarrollador** | Instalar el paquete |
+| **Una Xbox Series X en modo desarrollador** | Instalar el paquete |
 | *Solo para los overlays (§10)* | **MSYS2** con `gcc`, y el recompilador del propio framework compilado una vez |
 
 ### Qué Visual Studio

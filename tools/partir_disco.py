@@ -1,5 +1,5 @@
 # Parte un archivo en trozos para subirlo por el Device Portal de la Xbox: las subidas pasan por
-# D:\DevelopmentFiles (5 GB, casi lleno en la xbox series cuarto) y el disco de SF EX Plus Alpha entero
+# D:\DevelopmentFiles (5 GB, casi siempre casi llena) y el disco de este juego entero
 # (528 MB) respondió 500. La entrada UWP del juego (UWP\SDL_winrt_main_NonXAML.cpp) une las partes al
 # arrancar. Copia de partir_disco.py de Melee (2026-10-01), con la carpeta de salida como argumento.
 # Uso: py -3.13 partir_disco.py <archivo> <carpeta de salida> [MiB por parte, 150 por defecto]

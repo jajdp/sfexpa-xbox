@@ -86,8 +86,7 @@ int SDL_main_with_core_exit(int argc, char* argv[])
 }
 
 // --- Recompilaciones (2026-10-02) -------------------------------------------------------------------
-// El Device Portal de la Xbox sube los archivos a través de D:\DevelopmentFiles (5 GB, casi lleno en la
-// xbox series cuarto) y respondió 500 al subir el disco entero (528 MB). Se sube partido en
+// El Device Portal de la Xbox sube los archivos a través de D:\DevelopmentFiles (5 GB, casi siempre casi llena) y respondió 500 al subir el disco entero (528 MB). Se sube partido en
 // «<nombre>.parte1», «<nombre>.parte2»… dentro de LocalState\PSXRecomp\SLUS-00548\disc\ y aquí se une, una
 // sola vez, antes de arrancar el runtime (las partes se quedan; el runtime lee el archivo que cita game.cue).
 // Receta de la entrada UWP de Melee (Decompilaciones, 2026-10-01). LocalState se saca del Temp de la app

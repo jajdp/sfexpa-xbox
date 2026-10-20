@@ -74,7 +74,7 @@ $?
 | **Python 3** | The patches. Standard library only |
 | **Git** | Cloning the game project with its submodules |
 | **Your own disc and BIOS** | An NTSC-U dump of `SLUS-00548` (`.bin` + `.cue`) and a **retail SCPH-1001 BIOS**. This game will not boot without it |
-| **An Xbox Series in Developer Mode** | Installing the package |
+| **An Xbox Series X in Developer Mode** | Installing the package |
 | *For the overlays only (§10)* | **MSYS2** with `gcc`, and the framework's own recompiler built once |
 
 ### Which Visual Studio

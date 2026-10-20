@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # Rasterizador por software rápido y pasada ancha (16:9) en un segundo hilo, con los MISMOS píxeles, en
 # psxrecomp/runtime/src/: gpu_sw_renderer.c, gpu.c y main.cpp. Parte del gpu_sw_renderer.c ORIGINAL.
-# Motivo (medido en la xbox series cuarto, 2026-10-03, con la demo del juego y el registro de fases): en 16:9 las
+# Motivo (medido en una Xbox Series X, 2026-10-03, con la demo del juego y el registro de fases): en 16:9 las
 # peleas iban a 54-55 FPS y en 4:3 a 60, porque el modo ancho dibuja cada primitiva dos veces (la VRAM fiel y la
 # superficie ancha) y en la consola el dibujo es por software; con el rasterizador rápido, 56-59, y el dibujo seguía
 # siendo el 26-32 % del cuadro.
@@ -21,7 +21,7 @@
 # Comprobado (2026-10-03) en un banco que dibuja con el original y con este, con las mismas
 # operaciones al azar (5 semillas x 100 000; escala 1 y 2; con y sin bilineal; la variante con hilo tres veces por
 # semilla), dan las mismas huellas en las 40 comparaciones; un cuadro de pelea sintético baja de 11,7 a 4,5 ms en el
-# PC. En la xbox series cuarto (0.2.9.3, demo en 16:9): 60 FPS en la pelea pesada (antes 56-59), el dibujo baja del
+# PC. En la Xbox Series X (0.2.9.3, demo en 16:9): 60 FPS en la pelea pesada (antes 56-59), el dibujo baja del
 # 25-30 % al 9-16 % del cuadro, ~82 000 órdenes por segundo al hilo y 0 esperas.
 # Los comentarios del código van en inglés, como el resto del runtime. Todo o nada; atómico; conserva el fin de línea.
 import os

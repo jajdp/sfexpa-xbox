@@ -4,7 +4,7 @@
 # anillo de 1 048 576 entradas (gp0_ring_record: unos 120 MB, con la dirección de retorno del juego) y cada primitiva
 # en un censo de 2 097 152 (ws_census_record: 48 MB, con dos lecturas de la memoria del juego). Los dos solo los lee
 # el servidor de depuración (gpu_frame_dump, ws_census), que la versión de Xbox no lleva (PSX_NO_DEBUG_TOOLS): ahí
-# solo costaban tiempo y memoria en cada orden. Medido en la xbox series cuarto el 2026-10-03 (registro de fases): el
+# solo costaban tiempo y memoria en cada orden. Medido en una Xbox Series X el 2026-10-03 (registro de fases): el
 # dibujo de la GPU era el 26-32 % del cuadro en las peleas en 16:9. Se conserva lo que sí usa el modo ancho
 # (ws_bg_phase_note, ws_note_overhang). Los comentarios del código van en inglés, como el resto del runtime.
 # Cada cambio tiene una firma: si ya está, se salta. Todo o nada; atómico; conserva el fin de línea.
