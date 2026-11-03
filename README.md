@@ -104,6 +104,18 @@ the log said in each case and what was measured, is in
 
 ## Credits and license
 
+**Almost none of what makes this work is ours.** This repository is a recipe that glues together other people's work; without any one of these pieces there would be no port at all.
+
+| What it does | Who made it | License |
+|---|---|---|
+| **[plusalpha-recomp](https://github.com/guimaraf/plusalpha-recomp)** — recompiles *Street Fighter EX Plus Alpha* | **guimaraf** | none declared |
+| **[psxrecomp-plusalpha](https://github.com/guimaraf/psxrecomp-plusalpha)** — its psxrecomp fork | **guimaraf** | see the project |
+| **[psxrecomp](https://github.com/RetroPortingToolKit/psxrecomp)** — the PlayStation static recompiler ecosystem | **RetroPortingToolKit** | PolyForm Noncommercial 1.0.0 |
+| **[SDL](https://github.com/libsdl-org/SDL)** — window, input and audio | **Sam Lantinga** and the SDL contributors | zlib |
+
+**The packaging recipe, the tooling and this documentation** are by **Recompilaciones**.
+
+
 Port and tooling by **Recompilaciones**. Released under the
 [PolyForm Noncommercial License 1.0.0](LICENSE), matching the license of the psxrecomp framework this is a
 derivative of.
