@@ -34,6 +34,7 @@ MANIFIESTO = os.path.join(REPO, 'package', 'Package.appxmanifest')
 
 MARCA = 'sfexpa-xbox (Recompilaciones)'
 PROYECTO_BASE = 'guimaraf/plusalpha-recomp'
+COMMIT_BASE = '9e87fa7'     # el commit contra el que se hizo: con otro, algun parche no encuentra su sitio
 
 # Los pasos informan en castellano, con acentos, y la consola de Windows arranca en una página de
 # códigos que no los tiene (cp1252 o cp850): sin esto, imprimir el informe de un paso levanta un
@@ -164,8 +165,9 @@ def main():
         if r.returncode != 0:
             print((r.stderr or '').strip())
             sys.exit('\nse detuvo en %s (nada mas se aplico). El arbol no es el que este paso '
-                     'espera: comprueba que es %s con sus submodulos y que los pasos anteriores '
-                     'estan puestos.' % (script, PROYECTO_BASE))
+                     'espera: comprueba que es %s en el commit %s, con sus submodulos '
+                     '(docs/INSTALL.es.md, apartado 2), y que los pasos anteriores estan puestos.'
+                     % (script, PROYECTO_BASE, COMMIT_BASE))
         if salida and 'ya estaba' not in salida:
             hechos.append(script)
 

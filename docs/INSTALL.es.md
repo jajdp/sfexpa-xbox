@@ -103,28 +103,35 @@ para WindowsStore la primera vez. **SDL3 no sirve**: no tiene backend de WinRT.
 
 ## 2. El proyecto del juego
 
-Este repositorio no trae el juego: trae lo que hay que hacerle. Clona el proyecto **con sus
-submódulos** (el framework es uno de ellos):
+Este repositorio no trae el juego: trae lo que hay que hacerle. Clona el proyecto, ponlo
+en el commit para el que se hizo esta receta y trae sus submódulos (el framework es uno de ellos):
 
 > **Dónde se escribe:** en **PowerShell** —pulsa la tecla **Windows**, escribe `powershell` y
 > pulsa **Enter**—, en una ventana **normal**: no hace falta «ejecutar como administrador»,
 > desde la carpeta donde quieras el árbol.
 
 ```powershell
-git clone --recurse-submodules https://github.com/guimaraf/plusalpha-recomp.git C:\sfexpa\plusalpha-recomp
+git clone https://github.com/guimaraf/plusalpha-recomp.git C:\sfexpa\plusalpha-recomp
+git -C C:\sfexpa\plusalpha-recomp checkout 9e87fa7
+git -C C:\sfexpa\plusalpha-recomp submodule update --init --recursive
 ```
+
+La segunda contesta con una nota larga en inglés sobre un *detached HEAD*: es lo que tiene que decir.
 
 Son unos 200 MB: el C del ejecutable del juego viene generado dentro del repositorio.
 
 ⚠ **Compílalo y pruébalo en tu PC primero**, siguiendo las instrucciones del propio proyecto. Si no
 corre en el PC, no va a correr en la consola, y aquí tendrías dos problemas a la vez en vez de uno.
 
-**Sobre la versión.** Esta receta se escribió y se probó contra la rama `main` del proyecto, commit
-`9e87fa7` (framework `eec0c31`). Los parches comprueban lo que esperan encontrar antes de escribir,
-así que si el proyecto cambia por debajo, el que no cuadre se detiene y lo dice en vez de estropear
-el árbol. La rama `main` es a propósito: su C del ejecutable cubre el **79,2 %** del juego, mientras
-el de la última versión publicada cubre el 58 %, y en esa diferencia está el escenario de Sakura
-yendo a velocidad normal ([`HOW-IT-WORKS.es.md`](HOW-IT-WORKS.es.md)).
+⚠ **No te saltes el `checkout`.** Esta receta se escribió y se probó contra el commit `9e87fa7` de la
+rama `main` del proyecto (framework `eec0c31`), y desde entonces el proyecto ha cambiado. Probado el
+2026-12-27: con su última versión, el paso 3 se para en el segundo parche. No se estropea nada, porque
+cada parche comprueba lo que espera encontrar antes de escribir, pero el port no entra. Si lo que
+tienes es la última versión, empieza de nuevo en una carpeta vacía.
+
+Que sea un commit de `main`, y no la versión publicada de entonces, es a propósito: su C del ejecutable
+cubre el **79,2 %** del juego, mientras el de aquella versión cubría el 58 %, y en esa diferencia está
+el escenario de Sakura yendo a velocidad normal ([`HOW-IT-WORKS.es.md`](HOW-IT-WORKS.es.md)).
 
 ---
 

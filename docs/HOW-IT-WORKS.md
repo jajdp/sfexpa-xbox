@@ -141,7 +141,7 @@ other, which is what this recipe uses, is the project's **`main`** branch, whose
 goes up to **1 358 functions and 619 384 bytes (79.2%)** and covers those addresses and the other
 stages'. With it, a 511-second session with 15 loads had **not one second below 0.95x**.
 
-That is why [`INSTALL.md`](INSTALL.md) §2 says `main` and not the latest release.
+That is why [`INSTALL.md`](INSTALL.md) §2 uses a commit of `main` and not the release there was at the time.
 
 ## Three small things that stopped the build
 

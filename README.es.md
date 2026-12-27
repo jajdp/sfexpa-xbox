@@ -45,7 +45,7 @@ juego leído de tu disco*: las herramientas que los producen están aquí; el re
 
 | | |
 |---|---|
-| El proyecto del juego | [guimaraf/plusalpha-recomp](https://github.com/guimaraf/plusalpha-recomp), sobre su fork de [psxrecomp](https://github.com/guimaraf/psxrecomp-plusalpha), clonado con `--recurse-submodules` y **compilando y corriendo en tu PC primero** |
+| El proyecto del juego | [guimaraf/plusalpha-recomp](https://github.com/guimaraf/plusalpha-recomp), sobre su fork de [psxrecomp](https://github.com/guimaraf/psxrecomp-plusalpha), en el commit `9e87fa7` ([`docs/INSTALL.es.md`](docs/INSTALL.es.md) §2 trae las órdenes) y **compilando y corriendo en tu PC primero** |
 | Tu propio disco | Un volcado NTSC-U de `SLUS-00548`, más una **BIOS SCPH-1001 de consola**: este juego no arranca sin ella |
 | Visual Studio | 2022, con las herramientas de C++ **y el componente de UWP para C++**: aquí es MSBuild quien empaqueta y firma, así que la carga de trabajo UWP hace falta de verdad. El generador está fijado como `Visual Studio 17 2022` en una línea de [`tools/construir-uwp.ps1`](tools/construir-uwp.ps1) |
 | PowerShell | La que Windows ya trae: **PowerShell 7 no hace falta**. Las órdenes llevan `-ExecutionPolicy Bypass` porque un Windows de fábrica no ejecuta un `.ps1` sin eso |

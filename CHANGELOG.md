@@ -6,6 +6,16 @@ The versions here are **the repository's**, not the package's. The package versi
 pass to `construir-uwp.ps1 -Version`, and it has to go up on every package you install, because the
 console will not replace a package with one of the same version.
 
+## [1.0.4] — 2026-12-27
+
+### Fixed
+
+- **The guide could no longer be followed.** It cloned the latest version of the game project, which has
+  moved on since this recipe was made, and step 3 stopped at the second patch. The commands now put the
+  project on commit `9e87fa7`, the one this was written and tested against. Followed again on 2026-12-27
+  from an empty folder, up to the end of step 3.
+- When a patch stops, `apply_uwp.py` says which commit the project has to be on.
+
 ## [1.0.3] — 2026-11-03
 
 ### Changed

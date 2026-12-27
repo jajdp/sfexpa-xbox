@@ -143,7 +143,7 @@ y prólogos) y la pelea pasó a **1,06x**, pero aparecieron otros huecos en otro
 **1 358 funciones y 619 384 bytes (79,2 %)** y cubre esas direcciones y las de los demás escenarios.
 Con ella, una partida de 511 segundos con 15 cargas no tuvo **ni un segundo por debajo de 0,95x**.
 
-Por eso [`INSTALL.es.md`](INSTALL.es.md) §2 dice `main` y no la última versión publicada.
+Por eso [`INSTALL.es.md`](INSTALL.es.md) §2 usa un commit de `main` y no la versión publicada de entonces.
 
 ## Tres cosas pequeñas que paraban la compilación
 

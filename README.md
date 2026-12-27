@@ -45,7 +45,7 @@ they are *game code read from your disc*: the tools that produce them are here, 
 
 | | |
 |---|---|
-| The game project | [guimaraf/plusalpha-recomp](https://github.com/guimaraf/plusalpha-recomp) on its [psxrecomp](https://github.com/guimaraf/psxrecomp-plusalpha) fork, cloned with `--recurse-submodules`, **building and running on your PC first** |
+| The game project | [guimaraf/plusalpha-recomp](https://github.com/guimaraf/plusalpha-recomp) on its [psxrecomp](https://github.com/guimaraf/psxrecomp-plusalpha) fork, at commit `9e87fa7` ([`docs/INSTALL.md`](docs/INSTALL.md) §2 has the commands), **building and running on your PC first** |
 | Your own disc | An NTSC-U dump of `SLUS-00548`, plus a **retail SCPH-1001 BIOS** — this game refuses to boot without it |
 | Visual Studio | 2022, with the C++ tools **and the C++ UWP component**: here MSBuild is what packages and signs, so the UWP workload is genuinely needed. The generator is pinned to `Visual Studio 17 2022` in one line of [`tools/construir-uwp.ps1`](tools/construir-uwp.ps1) |
 | PowerShell | The one Windows already ships: **PowerShell 7 is not needed**. The commands carry `-ExecutionPolicy Bypass` because a stock Windows will not run a `.ps1` without it |

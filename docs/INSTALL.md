@@ -99,28 +99,35 @@ WindowsStore the first time. **SDL3 will not do**: it has no WinRT backend.
 
 ## 2. The game project
 
-This repository does not carry the game: it carries what to do to it. Clone the project **with its
-submodules** (the framework is one of them):
+This repository does not carry the game: it carries what to do to it. Clone the project, put it
+on the commit this recipe was made for, and bring its submodules (the framework is one of them):
 
 > **Where to type this:** in **PowerShell** — press the **Windows** key, type `powershell` and
 > press **Enter** — in an **ordinary** window: you do not need "run as administrator", from
 > wherever you want the tree.
 
 ```powershell
-git clone --recurse-submodules https://github.com/guimaraf/plusalpha-recomp.git C:\sfexpa\plusalpha-recomp
+git clone https://github.com/guimaraf/plusalpha-recomp.git C:\sfexpa\plusalpha-recomp
+git -C C:\sfexpa\plusalpha-recomp checkout 9e87fa7
+git -C C:\sfexpa\plusalpha-recomp submodule update --init --recursive
 ```
+
+The second one answers with a long note about a *detached HEAD*: that is what it has to say.
 
 About 200 MB: the C of the game's executable comes generated inside the repository.
 
 ⚠ **Build it and run it on your PC first**, following the project's own instructions. If it does
 not run on the PC it will not run on the console, and you would be debugging two things at once.
 
-**About the version.** This recipe was written and tested against the project's `main` branch,
-commit `9e87fa7` (framework `eec0c31`). The patches check what they expect to find before writing,
-so if the project moves underneath, the one that does not match stops and says so instead of
-corrupting the tree. `main` is deliberate: its C of the executable covers **79.2%** of the game,
-where the last released build covers 58%, and Sakura's stage running at full speed is in that
-difference ([`HOW-IT-WORKS.md`](HOW-IT-WORKS.md)).
+⚠ **Do not skip the `checkout`.** This recipe was written and tested against commit `9e87fa7` of the
+project's `main` branch (framework `eec0c31`), and the project has moved on since. Tried on
+2026-12-27: on its latest version, step 3 stops at the second patch. Nothing gets corrupted, because
+every patch checks what it expects to find before writing, but the port does not go in. If what you
+have is the latest version, start again in an empty folder.
+
+A commit of `main`, and not the release there was at the time, is deliberate: its C of the executable
+covers **79.2%** of the game, where that release covered 58%, and Sakura's stage running at full speed
+is in that difference ([`HOW-IT-WORKS.md`](HOW-IT-WORKS.md)).
 
 ---
 
