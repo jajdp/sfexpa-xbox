@@ -1,0 +1,51 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Street Fighter EX Plus Alpha",
+  "wikidata": "Q108884782",
+  "system": "PS1",
+  "type": "recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-00548",
+    "sha1": "4a25dab2bdc11372ab8496c807c28d49a476137d",
+    "crc32": "c7f78b70",
+    "size": 528049872
+  },
+  "project": "plusalpha-recomp for Xbox (UWP port)",
+  "status": "playable",
+  "targets": [
+    "Xbox Series"
+  ],
+  "toolchain": "Psxrecomp",
+  "approach": "UWP port of plusalpha-recomp, a static recompilation made with its own version of PSXRecomp.",
+  "started": "2026-10-02",
+  "maintainers": [
+    {
+      "name": "jajdp",
+      "link": "https://github.com/jajdp"
+    }
+  ],
+  "links": [
+    {
+      "label": "Original project",
+      "url": "https://github.com/guimaraf/plusalpha-recomp"
+    },
+    {
+      "label": "Recompiler",
+      "url": "https://github.com/guimaraf/psxrecomp-plusalpha"
+    }
+  ],
+  "help": [
+    "Finish Arcade mode with every character and report how it went",
+    "Test it on an Xbox Series S"
+  ],
+  "tags": [
+    "xbox",
+    "uwp",
+    "dev-mode",
+    "fighting",
+    "widescreen",
+    "60fps"
+  ],
+  "notes": "This is a port: the recompilation is plusalpha-recomp, by guimaraf, on top of PSXRecomp. This repository has what the Xbox needs, as a recipe to build it, with no executables. On two Series X consoles it is played with a controller, in 16:9 and at 60 FPS, and even if the console closes it in the background, it picks up where you left off. It also needs the PlayStation BIOS SCPH-1001. Still to do: check the whole game and test it on a Series S."
+}
